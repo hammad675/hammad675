@@ -1,6 +1,6 @@
 Introduction
 <br>
-<h1>Hi👋Iam a student of a Computer Science Learning Development. |want to become a full stack developer.</h1>
+<h1>Hi👋Iam a student of a Computer Science Learning Development. | Want to become a full stack developer😎.</h1>
   <br>
   <hr>
 <h2>I am learning.</h2>
